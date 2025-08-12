@@ -1,0 +1,18 @@
+2020-07-30.log.txt
+abc..txt
+Desktop
+details.sh
+Documents
+Downloads
+lsoutput.txt
+Music
+Pictures
+Public
+Templates
+test.txt
+todays_date.log
+variables
+Videos
+Friday 07 August 2020 08:54:05 PM IST
+Saturday 22 August 2020 06:15:12 PM IST
+Saturday 22 August 2020 06:16:27 PM IST

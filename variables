@@ -1,0 +1,35 @@
+#!/bin/bash
+
+
+echo $z #by default the values is empty
+x=3 #there should not be any space during assignment operation
+y=4
+z=7
+echo "$x" 
+echo "$y"
+echo $z
+
+<< multiple
+ line comments(any name)
+line1,loine2
+multiple
+
+echo -e "$x \n $y \n $z" #to write data in multiple lines we use -e to interpret \n
+
+#storing something in variable it stores in RAM.
+
+ls > lsoutput.txt #stores value of ls command in file lsoutput.txt
+my_ls_output=$(ls) #my_ls_value = `ls` storing value of ls command in a variable
+echo $my_ls_output
+
+todays_date=$(date +"%Y-%m-%d")
+echo $todays_date
+logfile=${todays_date}.log
+#mkdir $logfile
+ touch abc..txt
+touch $logfile
+#user defined variables are defined by user have limited scope
+#system defined varibales are defined by system and have gloal scope always in caps.
+#special variables ike $? status variable.
+printenv|grep USER
+read -p "enter 3 vals" a b c

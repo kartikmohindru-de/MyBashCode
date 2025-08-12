@@ -1,0 +1,14 @@
+!#/bin/bash
+# use to display string 
+echo "string to display"
+variable=256
+echo "$variable"
+echo $(pwd)
+#echo $(command)
+#-n appends the following line in the outpu
+echo -n $(ls)
+echo $(pwd)
+#-e helps in understanding escape characters like \n,\b(takes next line cursor one back),\t horizontal tab \v vertical tab \a creates a send, \\ escape special symbols like getting $ in a string \\$ .
+#echo with colour 
+#echo -e "\033[colorcodem this is a colour:\033[0m" the following \033 is to limit the colour to that string only
+echo -e "\033[92m this is a colour:\033[0m"
